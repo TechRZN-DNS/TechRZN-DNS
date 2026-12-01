@@ -1,16 +1,12 @@
 <div align="center">
 
-<a href="https://techrzn.com">
-  <img src="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-DNS/main/techrznicon.jpg" width="130" alt="TechRZN Filter-Hub Icon" />
-</a>
-
-# TechRZN
-
 <p align="center">
   <a href="https://techrzn.com">
-    <img src="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-DNS/main/techrzn-banner.jpg" width="760" alt="TechRZN Filter-Hub – DNS-Blocklisten für AdGuard Home, Pi-hole & Technitium" />
+    <img src="https://raw.githubusercontent.com/TechRZN-DNS/TechRZN-DNS/main/techrzn-banner.jpg" width="100%" alt="TechRZN Filter-Hub – DNS-Blocklisten für AdGuard Home, Pi-hole & Technitium" />
   </a>
 </p>
+
+# TechRZN
 
 [![Website](https://img.shields.io/badge/WEBSEITE-TECHRZN.COM-00D2FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://techrzn.com)
 [![Patreon](https://img.shields.io/badge/PATREON-Support-orange?style=for-the-badge&logo=patreon)](https://www.patreon.com/c/TechRZN)
